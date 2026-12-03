@@ -53,6 +53,23 @@ export default function ProjectsPage() {
       liveUrl: "https://pos-erp-system-pos-chi.vercel.app/",
       imageUrl: "/pos.png", // Update this path to your Vercel screenshot in the public folder
     },
+    {
+      id: 3,
+      title: "3D Portfolio",
+      description:
+        "An immersive 3D portfolio showcasing skills through interactive experiences, creative animations, and modern web technologies.",
+      labels: [
+        "Next.js",
+        "TypeScript",
+        "Ant Design",
+        "Zustand",
+        "Three.js",
+        "GSAP",
+      ],
+      githubUrl: "#",
+      liveUrl: "https://3d-portfolio-lac-rho.vercel.app/",
+      imageUrl: "/3dportfolio.png", // Update this path to your Vercel screenshot in the public folder
+    },
     // {
     //   id: 3,
     //   title: "Real Estate Property Finder",
